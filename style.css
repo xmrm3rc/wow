@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    margin: 0;
+    background: #ece7e7;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+.card{
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+h1, h2 {
+    margin-top: 0;
+    color: cadetblue;
+}
+
+.intro {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.book-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    display: grid;
+    gap: 16px;
+
+}
+.form-group label {
+    font-weight: 800;
+    color: #555;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 14px;
+    border-color: #155724;
+    border-width: 2px;
+}
+input:hover {
+    border-color:#721c24
+}
+
+input:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    background: #007bff;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.message{
+    margin-top: 16px;
+    padding: 12px;
+    font-weight: 600;
+}
+.message.success {
+    color: #155724;
+}
+
+.message.error {
+    color: #721c24;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table:hover {
+    background: #f9f9f9;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+}
+.empty-state {
+    text-align: center;
+    color: #777;
+    padding: 40px 0;
+}
+.bigBoy {
+    font-size: 0.9em;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #b19698;
+}
+
+@media (max-width: 600px) {
+    .card {
+        gap: 8px;
+        padding: 18px;
+    }
+    button {
+        width: 100%;
+    }
+}
